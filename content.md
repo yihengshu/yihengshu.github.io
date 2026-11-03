@@ -109,9 +109,9 @@ Hui Fang, Danning Zhang, **Yiheng Shu**, Guibing Guo
 Hui Fang, Danning Zhang, Guibing Guo, **Yiheng Shu**  
 [[slides](files/ICWE19_tutorial_slides.pdf)] [[intro](https://icwe2019.webengineering.org/program_tutorials/)] [[Springer Link](https://link.springer.com/chapter/10.1007/978-3-030-19274-7_47)] [[BibTeX](https://dblp.org/rec/conf/icwe/0002GZS19.html?view=bibtex)]
 
-## Softwares
+## Software
 
-- HippoRAG: long-term memory for language agents  
+- **HippoRAG**: long-term memory for language agents  
 [[code (4k+ stars)](https://github.com/OSU-NLP-Group/HippoRAG)] [[PyPI](https://pypi.org/project/hipporag/)]
 
 - **BrainFog**: a free macOS app for inspecting and managing memory and context of coding agents (Claude Code, Codex, Cursor, Copilot, Gemini, etc.), showing which files each agent loads  

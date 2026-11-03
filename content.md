@@ -67,7 +67,7 @@ Boyu Gou*, Zanming Huang*, Yuting Ning*, Yu Gu, Michael Lin, Weijian Qi, Andrei 
 
 - **[ICML'25]** From RAG to Memory: Non-Parametric Continual Learning for Large Language Model  
 Bernal Jiménez Gutiérrez*, **Yiheng Shu**\*, Weijian Qi, Sizhe Zhou, Yu Su  
-[[paper](https://arxiv.org/abs/2502.14802)] [[code (4k stars)](https://github.com/OSU-NLP-Group/HippoRAG)] [[data](https://huggingface.co/datasets/osunlp/HippoRAG_2/tree/main)] [[poster](files/ICML25_HippoRAG2_poster.png)] [[talk](https://paperclub.aitinkerers.org/p/join-our-paper-club-with-ohio-state-from-rag-to-memory-non-parametric-continual-learning-for-large-language-models)] [[BibTex](https://dblp.org/rec/conf/icml/GutierrezSQZ025.html?view=bibtex)]
+[[paper](https://arxiv.org/abs/2502.14802)] [[code](https://github.com/OSU-NLP-Group/HippoRAG)] [[data](https://huggingface.co/datasets/osunlp/HippoRAG_2/tree/main)] [[poster](files/ICML25_HippoRAG2_poster.png)] [[talk](https://paperclub.aitinkerers.org/p/join-our-paper-club-with-ohio-state-from-rag-to-memory-non-parametric-continual-learning-for-large-language-models)] [[BibTex](https://dblp.org/rec/conf/icml/GutierrezSQZ025.html?view=bibtex)]
 
 - **[ICLR'25 Oral]** Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents  
 Boyu Gou, Ruohan Wang, Boyuan Zheng, Yanan Xie, Cheng Chang, **Yiheng Shu**, Huan Sun, Yu Su  
@@ -109,16 +109,24 @@ Hui Fang, Danning Zhang, **Yiheng Shu**, Guibing Guo
 Hui Fang, Danning Zhang, Guibing Guo, **Yiheng Shu**  
 [[slides](files/ICWE19_tutorial_slides.pdf)] [[intro](https://icwe2019.webengineering.org/program_tutorials/)] [[Springer Link](https://link.springer.com/chapter/10.1007/978-3-030-19274-7_47)] [[BibTeX](https://dblp.org/rec/conf/icwe/0002GZS19.html?view=bibtex)]
 
-<details>
-<summary><strong>Services</strong></summary>
+## Softwares
+
+- HippoRAG: long-term memory for language agents  
+[[code (4k+ stars)](https://github.com/OSU-NLP-Group/HippoRAG)] [[PyPI](https://pypi.org/project/hipporag/)]
+
+- **BrainFog**: a free macOS app for inspecting and managing memory and context of coding agents (Claude Code, Codex, Cursor, Copilot, Gemini, etc.), showing which files each agent loads  
+[[code](https://github.com/yhshu/BrainFog)] [[download](https://github.com/yhshu/BrainFog/releases/latest)]
+
+- **DisplayToggle**: a free macOS menu bar app for soft-disconnecting displays, switching resolutions, and keeping the Mac awake  
+[[code](https://github.com/yhshu/DisplayToggle)] [[download](https://github.com/yhshu/DisplayToggle/releases/latest)]
+
+## Services
 
 - Conference reviewer: NeurIPS (2025, 2026), ICLR (2026), AAAI (2026), ACL Rolling Review for ACL/EMNLP/NAACL (2024, 2025, 2026)
 - Demo track reviewer: ACL (2025), EMNLP (2024)
 - Workshop reviewer: [ICLR'25 Reasoning and Planning for LLMs](https://workshop-llm-reasoning-planning.github.io/), [WiNLP'24](https://www.winlp.org/winlp-2024-workshop/)
 - Journal reviewer: [IEEE Transactions on Big Data](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6687317)
-- Community: contributor to [MLNLP Paper-Writing-Tips](https://github.com/MLNLP-World/Paper-Writing-Tips) (Chinese, 3k+ stars)
-
-</details>
+- Community: contributor to [MLNLP Paper-Writing-Tips](https://github.com/MLNLP-World/Paper-Writing-Tips) (Chinese, 4k+ stars)
 
 <details>
 <summary><strong>Awards and Honors</strong></summary>

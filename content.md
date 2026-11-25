@@ -89,7 +89,7 @@ Yu Gu, **Yiheng Shu**, Hao Yu, Xiao Liu, Yuxiao Dong, Jie Tang, Jayanth Srinivas
 Xiang Huang, Sitao Cheng, **Yiheng Shu**, Yuheng Bao, Yuzhong Qu  
 [[paper](https://arxiv.org/abs/2306.07597)] [[code](https://github.com/cdhx/QDTQA)] [[proceedings](https://ojs.aaai.org/index.php/AAAI/article/view/26519/26291)] [[BibTeX](https://dblp.org/rec/conf/aaai/HuangCSBQ23.html?view=bibtex)]
 
-- **[EMNLP'22]** TIARA: Multi-grained Retrieval for Robust Question Answering over Large Knowledge Base  
+- **[EMNLP'22]** TIARA: Multi-grained Retrieval for Robust Question Answering over Large Knowledge Bases  
 **Yiheng Shu**, Zhiwei Yu, Yuhan Li, Börje F. Karlsson, Tingting Ma, Yuzhong Qu, Chin-Yew Lin  
 [[paper](https://arxiv.org/abs/2210.12925)] [[code](https://github.com/microsoft/KC/tree/main/papers/TIARA)] [[data](https://drive.google.com/file/d/171vTwW-tO4_5DdEzlYljj2-M3YHvegYF/view?usp=sharing)] [[poster](files/EMNLP22poster.pdf)] [[slides](files/EMNLP22slides.pdf)] [[video](https://s3.amazonaws.com/pf-user-files-01/u-59356/uploads/2022-11-04/fr03tjr/EMNLP22.mp4)] [[proceedings](https://aclanthology.org/2022.emnlp-main.555/)] [[BibTeX](https://aclanthology.org/2022.emnlp-main.555.bib)]
 

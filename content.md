@@ -51,7 +51,7 @@ Feel free to reach out to me if you’re interested in my research.
 
 - **[NeurIPS'26 TTCL, Runner-up Paper Award]** AgentCL: Toward Rigorous Evaluation of Continual Learning in Language Agents  
 **Yiheng Shu**, Bernal Jiménez Gutiérrez, Saisri Padmaja Jonnalagedda, Yuguang Yao, Huan Sun, Yu Su  
-[[paper](https://arxiv.org/abs/2606.02461)] [[data](https://huggingface.co/datasets/osunlp/AgentCL)]
+[[paper](https://arxiv.org/abs/2606.02461)] [[data](https://huggingface.co/datasets/osunlp/AgentCL)] [[poster](files/NeurIPS26_AgentCL_poster.pdf)]
 
 - **[EMNLP'26 Findings]** Building Long-Term LLM Memory with Neo-Davidsonian Discourse Units  
 Sizhe Zhou, Yanzhen Shen, Siru Ouyang, Yuyang Bai, **Yiheng Shu**, Yu Zhang, Jiawei Han  

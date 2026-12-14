@@ -49,9 +49,9 @@ Feel free to reach out to me if you’re interested in my research.
 
 *: Equal Contribution
 
-- **[NeurIPS'26 TTCL, Runner-up Paper Award]** AgentCL: Toward Rigorous Evaluation of Continual Learning in Language Agents  
+- **[NeurIPS'26 TTCL, Best Paper Runner-Up]** AgentCL: Toward Rigorous Evaluation of Continual Learning in Language Agents  
 **Yiheng Shu**, Bernal Jiménez Gutiérrez, Saisri Padmaja Jonnalagedda, Yuguang Yao, Huan Sun, Yu Su  
-[[paper](https://arxiv.org/abs/2606.02461)] [[data](https://huggingface.co/datasets/osunlp/AgentCL)] [[poster](files/NeurIPS26_AgentCL_poster.pdf)]
+[[paper](https://arxiv.org/abs/2606.02461)] [[data](https://huggingface.co/datasets/osunlp/AgentCL)] [[poster](files/NeurIPS26_AgentCL_poster.pdf)] [[slides](files/NeurIPS26_AgentCL_slides.pdf)]
 
 - **[EMNLP'26 Findings]** Building Long-Term LLM Memory with Neo-Davidsonian Discourse Units  
 Sizhe Zhou, Yanzhen Shen, Siru Ouyang, Yuyang Bai, **Yiheng Shu**, Yu Zhang, Jiawei Han  
@@ -131,16 +131,17 @@ Hui Fang, Danning Zhang, Guibing Guo, **Yiheng Shu**
 <details>
 <summary><strong>Awards and Honors</strong></summary>
 
+- Best Paper Runner-Up, NeurIPS 2026 Workshop: Towards Test-Time Continual Learning Agents (TTCL), 2026
 - Excellent Graduates, Nanjing University, 2023
 - Excellent Postgraduate Student, Nanjing University, 2022
 - First-class Yingcai Scholarship, Nanjing University, 2022
 - First-class Academic Scholarship for Master Students, Nanjing University, 2020-2022
-- Provincial Excellent Graduates, Education Department of Liaoning Province, 2020
-- Meritorious Winner of The Mathematical Contest in Modeling, COMAP, 2019
-- Suzhou Industrial Park Scholarship, Northeastern University, 2019
+- Provincial Excellent Graduates (top 3%), Education Department of Liaoning Province, 2020
+- Meritorious Winner in MCM/ICM (international top 7%), COMAP, 2019
+- Suzhou Industrial Park Scholarship (top 5%), Northeastern University (China), 2019
+- Pacemaker to Outstanding Student (top 1%), Northeastern University (China), 2018
 - National Scholarship, Ministry of Education of the P.R. China, 2018
-- Pacemaker to Excellent Students, Northeastern University, 2018
-- Excellent Student, Northeastern University, 2017
+- Excellent Student, Northeastern University (China), 2017
 
 </details>
 
